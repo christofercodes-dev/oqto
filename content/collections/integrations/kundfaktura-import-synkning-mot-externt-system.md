@@ -1,7 +1,7 @@
 ---
 id: 41070ff8-f074-4d46-bfdc-44e26eaa16c2
 blueprint: integration
-title: 'Kundfaktura import & synkning mot externt system'
+title: docTec
 external_id: 26a740cf-7209-4749-92ac-2cafb20fa704
 short_description: 'Kundfakturor som skapats i annat system importeras'
 description: |-
@@ -28,6 +28,9 @@ partner_website: 'https://www.doctech.nu'
 partner_about: 'docTech jobbar med bolags flöden som kundfakturor, leverantörsfakturor samt register och transaktioner.'
 price: 'Från 199'
 source_created_at: '2026-12-02 07:44'
-avatar:
-  - images/f2826beb-84a5-4f94-86f4-4adf56b86810.png
+avatar: images/f2826beb-84a5-4f94-86f4-4adf56b86810.png
+featured: false
+unpublished_by_import: false
+updated_by: 6ead66f0-701a-4c3b-a932-a20131ce2ae8
+updated_at: 1796283319
 ---
