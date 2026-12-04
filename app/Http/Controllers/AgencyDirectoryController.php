@@ -161,7 +161,8 @@ class AgencyDirectoryController extends Controller
             'service_options' => $services->map(fn (array $s) => [
                 'slug' => $s['slug'],
                 'label' => $s['name'],
-                'count' => $serviceCounts[$s['slug']] ?? 0,
+                // Inte "count": i en Antlers-loop är {{ count }} loopens egen räknare (1, 2, 3 …).
+                'agencies' => $serviceCounts[$s['slug']] ?? 0,
                 'checked' => in_array($s['slug'], $wantedServices, true),
             ])->all(),
             'sort_options' => collect([

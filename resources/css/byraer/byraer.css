@@ -678,10 +678,59 @@
     outline-offset: 2px;
 }
 
-.byraer-toggle-count {
-    margin-left: 4px;
+/* Tjänsterna: en enkel lista med kryssrutor i spalter, lättare att överblicka än knappar. */
+.byraer-checklist {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 2px 32px;
+}
 
-    opacity: 0.6;
+.byraer-check {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    padding: 7px 0;
+
+    border-bottom: 1px solid var(--art-line);
+
+    font-size: 0.95rem;
+    color: var(--art-ink);
+
+    cursor: pointer;
+}
+
+.byraer-check input {
+    flex: none;
+
+    width: 16px;
+    height: 16px;
+    margin: 0;
+
+    accent-color: var(--art-accent);
+
+    cursor: pointer;
+}
+
+.byraer-check input:focus-visible {
+    outline: 2px solid var(--art-accent);
+    outline-offset: 2px;
+}
+
+.byraer-check-label {
+    flex: 1;
+    min-width: 0;
+}
+
+.byraer-check:hover .byraer-check-label,
+.byraer-check:has(input:checked) .byraer-check-label {
+    color: var(--art-accent);
+}
+
+.byraer-check-count {
+    font-family: "Geist Mono", monospace;
+    font-size: 0.8rem;
+    color: #8a827c;
 }
 
 .byraer-search-foot {

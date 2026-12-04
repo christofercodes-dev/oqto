@@ -43,9 +43,9 @@
                     {{ if service_options }}
                         <details class="byraer-search-group byraer-services"{{ if open_services }} open{{ /if }}>
                             <summary class="byraer-label">Tjänster <span class="byraer-summary-hint">byrån ska erbjuda samtliga du väljer</span></summary>
-                            <div class="press-filters">
+                            <div class="byraer-checklist">
                                 {{ service_options }}
-                                    <label class="press-filter byraer-toggle"><input type="checkbox" name="tjanst[]" value="{{ slug | sanitize }}"{{ if checked }} checked{{ /if }}>{{ label | sanitize }} <span class="byraer-toggle-count">{{ count }}</span></label>
+                                    <label class="byraer-check"><input type="checkbox" name="tjanst[]" value="{{ slug | sanitize }}"{{ if checked }} checked{{ /if }}><span class="byraer-check-label">{{ label | sanitize }}</span><span class="byraer-check-count" aria-label="{{ agencies }} byråer">{{ agencies }}</span></label>
                                 {{ /service_options }}
                             </div>
                         </details>

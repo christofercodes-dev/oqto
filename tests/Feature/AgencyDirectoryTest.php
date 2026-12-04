@@ -86,6 +86,18 @@ class AgencyDirectoryTest extends TestCase
         ]);
     }
 
+    public function test_the_service_list_shows_how_many_agencies_offer_each_service(): void
+    {
+        $this->fakeThreeAgencies();
+
+        $html = $this->get('/byrakartan')->assertOk()->getContent();
+
+        preg_match_all('#<span class="byraer-check-label">([^<]+)</span><span class="byraer-check-count"[^>]*>(\d+)</span>#u', $html, $m);
+
+        // Inte loopens löpnummer (1, 2, 3) utan antalet byråer per tjänst.
+        $this->assertSame(['Deklaration' => '1', 'Lönehantering' => '1', 'Revision' => '2'], array_combine($m[1], $m[2]));
+    }
+
     public function test_it_lists_the_agencies_with_city_rating_services_and_website(): void
     {
         $this->fakeThreeAgencies();

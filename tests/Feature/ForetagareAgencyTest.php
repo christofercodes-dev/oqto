@@ -311,7 +311,7 @@ class ForetagareAgencyTest extends TestCase
 
             // Ingen Oqto-meny, logga eller sidfot...
             $response->assertDontSee('navbar-wrapper', false)
-                ->assertDontSee('/images/logos/logga02.svg', false)
+                ->assertDontSee('/images/logos/oqto-logo.svg', false)
                 ->assertDontSee('site-footer', false)
                 ->assertDontSee('menu-toggle', false);
 
