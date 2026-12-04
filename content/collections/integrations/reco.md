@@ -35,4 +35,6 @@ avatar:
 featured: false
 updated_by: 5cd91a7e-9398-4f5a-a175-60c6191660a0
 updated_at: 1795008019
+rating_average: 5.0
+rating_count: 1
 ---
