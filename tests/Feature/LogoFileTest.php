@@ -24,4 +24,16 @@ class LogoFileTest extends TestCase
             ->assertSee('src="/images/logos/oqto-logo.svg"', false)
             ->assertDontSee('logga02.svg', false);
     }
+
+    public function test_the_square_logos_for_external_services_are_200_by_200_svg(): void
+    {
+        foreach (['oqto-logo-200x200.svg', 'oqto-icon-200x200.svg'] as $file) {
+            $svg = simplexml_load_file(public_path('images/logos/'.$file));
+
+            $this->assertNotFalse($svg, $file);
+            $this->assertSame('200', (string) $svg['width'], $file);
+            $this->assertSame('200', (string) $svg['height'], $file);
+            $this->assertSame('0 0 200 200', (string) $svg['viewBox'], $file);
+        }
+    }
 }
