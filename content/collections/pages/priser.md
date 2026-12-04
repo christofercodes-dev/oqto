@@ -62,7 +62,6 @@ pricing_plans:
       - 'Allt i Traditionell'
       - 'Fritt antal verifikat'
       - 'Månadsavslut + autopilot'
-      - 'Ger byrån kickback'
     features:
       - id: GudXNrjP
         label: Bokföring
@@ -251,7 +250,6 @@ pricing_faq:
       - 'Attest & Betalning'
       - Automationer
       - Bankkoppling
-      - Kickback
     type: faq
     enabled: true
 users_small_title: Användarnivåer
