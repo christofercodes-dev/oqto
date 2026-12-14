@@ -19,12 +19,11 @@ partner_email: info@squidler.io
 partner_website: 'https://squidler.io'
 partner_about: 'Squidler utvecklar AI-kollegor.'
 source_created_at: '2026-09-24 14:34'
-avatar:
-  - images/c6ff65b4-34da-4018-8245-edfafc1ebf3b.png
+avatar: images/c6ff65b4-34da-4018-8245-edfafc1ebf3b.png
 rating_average: 4.7
 rating_count: 3
 company_employee_ranges:
-  - '0'
+  - 0
   - 10-49
   - 1-9
 company_revenue_ranges:
@@ -32,7 +31,8 @@ company_revenue_ranges:
   - 3-10
   - 10-50
 price: '500'
-featured: true
+featured: false
 updated_by: 6ead66f0-701a-4c3b-a932-a20131ce2ae8
-updated_at: 1796628261
+updated_at: 1797234421
+unpublished_by_import: false
 ---
