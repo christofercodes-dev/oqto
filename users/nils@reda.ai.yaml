@@ -1,7 +1,6 @@
 name: 'Nils Törnström-Wollmark'
 roles:
   - redaktoer
-super: true
 id: 4bbcd92c-58f4-497e-be27-480acee389ce
 password_hash: $2y$12$8anh.DGVCEFowbJrWZKtnOwiWT8D/ZYXfQAgcvzNM9zmWygRW1Luy
 preferences:
