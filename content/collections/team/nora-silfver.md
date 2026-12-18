@@ -4,7 +4,8 @@ blueprint: team_member
 title: 'Nora Silfver'
 role: Developer
 updated_by: 5cd91a7e-9398-4f5a-a175-60c6191660a0
-updated_at: 1790109735
+updated_at: 1797581586
 image:
-  - oqto-kortaben-07275-up.jpg
+  - oqto_kortaben-1205@0.33x.jpg
+press_contact: false
 ---
