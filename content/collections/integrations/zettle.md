@@ -25,4 +25,6 @@ reasons:
 media:
   - images/38920511-fe05-4e45-8649-1f2078420259.png
   - images/acbe3e17-3276-4193-96ed-37e72873ddf3.png
+rating_average: 5.0
+rating_count: 4
 ---
