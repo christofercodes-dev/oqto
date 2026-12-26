@@ -31,4 +31,6 @@ media:
   - images/17c4181c-c494-4c4d-921f-7891af8c4409.png
   - images/6ea8702a-866d-4003-b0f5-d5d9a37cf4e0.png
   - images/907b05f1-ee1b-4ebb-8b1a-60cb4ddce6b4.png
+rating_average: 5.0
+rating_count: 1
 ---
