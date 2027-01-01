@@ -11,7 +11,7 @@ reasons:
   - 'Correct accounts and VAT, even for used vehicles'
   - 'Sales, workshop and purchasing in one place'
   - 'Connect in minutes, disconnect whenever you want'
-developer_name: 'BikeMeNow dev'
+developer_name: 'BikeMeNow AB'
 company_employee_ranges:
   - 1-9
 company_revenue_ranges:
